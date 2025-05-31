@@ -1,1 +1,1 @@
-Welcome to the hrei wiki!
+The HR initiative portfolio aims to improve training and morale within a firm. It consists of two programs. 
