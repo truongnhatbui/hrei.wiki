@@ -1,6 +1,6 @@
 The HR initiative portfolio aims to improve training and morale within a firm. It consists of two programs. 
 
-**Stakeholders **
+**Stakeholders**
 
 Common Stakeholders Required to Support Both Programs:
 
@@ -44,7 +44,7 @@ Program Objective: Improve the skills and competencies of employees through comp
 
 # Program 2: Employee Morale and Engagement
 
-**Program Objective: **
+**Program Objective:**
 
 Boost employee morale and engagement through various initiatives aimed at improving the workplace environment and culture.
 
@@ -70,7 +70,7 @@ HR Analyst (Olivia Chen): Analyzes employee engagement and morale data. Provides
 
 [Program Stakeholder Register](https://github.com/user-attachments/files/20529387/Program-Stakeholder-Register.xlsx)
 
-**Communications **
+**Communications**
 
 Communications Items Specific to Program 2
 
