@@ -14,6 +14,8 @@ Program Objective: Boost employee morale and engagement through various initiati
 
 [Program Stakeholder Register](https://github.com/user-attachments/files/20529387/Program-Stakeholder-Register.xlsx)
 
+[Program Communications Plan](https://github.com/user-attachments/files/20529432/Program-2-Communications-Management-Plan.xlsx)
+
 ## Project 2.1: Wellness and Work-Life Balance Program
 
 Description: Implement programs focused on improving employees' physical and mental well-being and promoting a healthy work-life balance.
